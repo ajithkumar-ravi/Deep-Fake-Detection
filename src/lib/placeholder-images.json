@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-abstract",
+      "description": "Abstract visualization of neural networks and deep learning",
+      "imageUrl": "https://images.unsplash.com/photo-1719550371336-7bb64b5cacfa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxuZXVyYWwlMjBuZXR3b3JrJTIwZGlnaXRhbHxlbnwwfHx8fDE3NzAyMDAyMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "neural network digital"
+    },
+    {
+      "id": "biometric-scan",
+      "description": "Close up of a face with biometric scan lines",
+      "imageUrl": "https://images.unsplash.com/photo-1661498109817-909a55ebd65f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8ZmFjaWFsJTIwcmVjb2duaXRpb258ZW58MHx8fHwxNzcwMjAwMjMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "facial recognition"
+    }
+  ]
 }
